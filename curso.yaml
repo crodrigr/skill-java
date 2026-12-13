@@ -80,5 +80,7 @@ discovery:
   rules:
     - match: "**/soluciones/**"
       visibility: "INSTRUCTOR"     # solo el docente
-    - match: "proyecto-final/solucion/**"
+    - match: "proyecto/mini-proyecto/solucion/**"
+      visibility: "INSTRUCTOR"
+    - match: "proyecto/proyecto-final/solucion/**"
       visibility: "INSTRUCTOR"

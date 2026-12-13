@@ -6,5 +6,5 @@ nbproject/private/
 *.class
 
 # Artefactos de ejecucion del Proyecto final (persistencia en archivo)
-/proyecto-final/solucion/pacientes.txt
-/proyecto-final/solucion/citas.ser
+/proyecto/proyecto-final/solucion/pacientes.txt
+/proyecto/proyecto-final/solucion/citas.ser
